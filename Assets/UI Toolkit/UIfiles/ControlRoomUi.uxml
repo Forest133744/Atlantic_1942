@@ -1,0 +1,72 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/UIfiles/ControlRoomUss.uss?fileID=7433441132597879392&amp;guid=0f4b25be7d9614645affa18294a1c3d4&amp;type=3#ControlRoomUss" />
+    <ui:VisualElement class="ControlRoomRoot">
+        <ui:VisualElement class="PanelLeft">
+            <ui:Label text="CURRENT DEPTH" class="PanelTitle" style="align-self: center;" />
+            <ui:Label text="112 m" name="CurrentDepth" class="ReadoutLarge" />
+            <ui:Label text="SET DEPTH" class="PanelTitle" style="align-self: center;" />
+            <ui:VisualElement name="SetDepth" class="DepthInput" style="margin-top: 5px;">
+                <ui:Label text="0" name="HundredsDepth" class="DepthDigit" style="cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Label text="0" name="TensDepth" class="DepthDigit" style="cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Label text="0" name="OnesDepth" class="DepthDigit" style="cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Label text=" m" class="DepthUnit" />
+                <ui:Button text="SET" name="Set_Depth_Button" class="ButtonStandard" style="width: 106px; height: 55px; margin-left: 40px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            </ui:VisualElement>
+            <ui:Label text="VENTILATION" class="PanelTitle" style="align-self: center; margin-top: 20px;" />
+            <ui:Button text="VENT" name="VentButton" class="ButtonStandard" style="margin-top: 5px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Button text="EMERGENCY BLOW" name="EmergencyButton" class="ButtonDanger" style="margin-top: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Label text="HIGH PRESSURE AIR" class="PanelTitle" style="align-self: center; margin-top: 30px;" />
+            <ui:Label text="82%" name="HPAirValue" class="ReadoutMedium" />
+            <ui:Label text="SONAR CONTROL" class="PanelTitle" style="align-self: center; margin-top: 30px;" />
+            <ui:VisualElement name="SonarControl" style="flex-direction: row; justify-content: center; margin-top: 20px;">
+                <ui:Button text="ON" name="Sonar_Mode_On" class="ButtonStandard" style="width: 109px; height: 95px; margin-right: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Button text="OFF" name="Sonar_Mode_Off" class="ButtonDanger" style="width: 109px; height: 95px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            </ui:VisualElement>
+            <ui:Button text="LAUNCH POSITION" name="Launch_Position_Button" class="ButtonStandard" style="width: 361px; height: 114px; margin-right: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;); align-self: center; margin-top: 30px;" />
+        </ui:VisualElement>
+        <ui:VisualElement class="PanelCenter">
+            <ui:Label text="PERISCOPE DEPTH" class="PanelTitle" />
+            <ui:Button text="PD" name="PD_Button" class="ButtonStandard" style="width: 119px; height: 51px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Label text="USE WITH CAUTION" class="PanelTitle" />
+            <ui:Label text="HIGH FREQUENCY SONAR" name="HFS" class="ReadoutMedium" />
+            <ui:VisualElement name="Sonar" class="sonar" style="margin-top: 30px; margin-bottom: 200px;">
+                <ui:VisualElement name="SonarCircle" class="SonarCircle" style="flex-grow: 1; width: 80px; height: 80px;" />
+                <ui:VisualElement name="SonarCircle" class="SonarCircle" style="flex-grow: 1; width: 150px; height: 150px;" />
+                <ui:VisualElement name="SonarCircle" class="SonarCircle" style="flex-grow: 1; width: 220px; height: 220px;" />
+                <ui:VisualElement name="SonarCircle" class="SonarCircle" style="flex-grow: 1; width: 290px; height: 290px;" />
+                <ui:VisualElement name="SonarCircle" class="SonarCircle" style="flex-grow: 1; width: 360px; height: 360px;" />
+                <ui:VisualElement name="SonarCircle" class="SonarCircle" style="flex-grow: 1; width: 430px; height: 430px;" />
+                <ui:VisualElement name="SonarCircle" class="SonarCircle" style="flex-grow: 1; width: 500px; height: 500px;" />
+                <ui:VisualElement name="SonarCircle" class="SonarCircle" style="flex-grow: 1;" />
+                <ui:VisualElement name="SonarLine" class="sonar-line" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="PanelRight">
+            <ui:Label text="ENGINE MODE" class="PanelTitle" style="align-self: center; margin-top: 3px;" />
+            <ui:Button text="REVERSE" name="EngineReverse" class="ButtonStandard" style="margin-top: 15px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Button text="STOP" name="EngineStop" class="ButtonStandard" style="margin-top: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Button text="1/3" name="Engine13" class="ButtonStandard" style="margin-top: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Button text="2/3" name="Engine23" class="ButtonStandard" style="margin-top: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Button text="FULL" name="EngineFull" class="ButtonStandard" style="margin-top: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Button text="FLANK" name="EngineFlank" class="ButtonDanger" style="margin-top: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Label text="SET COURSE" class="PanelTitle" style="align-self: center; margin-top: 10px;" />
+            <ui:VisualElement name="SetCourse" class="CourseInput" style="margin-left: 60px;">
+                <ui:Label text="0" name="HundredsCourse" class="DepthDigit" style="cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Label text="0" name="TensCourse" class="DepthDigit" style="cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Label text="0" name="OnesCourse" class="DepthDigit" style="cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Label text=" °" class="DepthUnit" />
+                <ui:Button text="SET" name="Set_Course" class="ButtonStandard" style="width: 108px; height: 50px; margin-left: 20px; margin-bottom: 5px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            </ui:VisualElement>
+            <ui:Label text="CURRENT COURSE" class="PanelTitle" style="align-self: center;" />
+            <ui:Label text="045°" name="CurrentCourse" class="ReadoutLarge" />
+            <ui:Label text="ENGINE CONTROL" class="PanelTitle" style="align-self: center; margin-top: 20px;" />
+            <ui:Button text="ON" name="Engine_Control_On" class="ButtonStandard" style="margin-top: 15px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:Button text="OFF" name="Engine_Control_Off" class="ButtonDanger" style="margin-top: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <ui:VisualElement style="flex-grow: 1; flex-direction: row; margin-top: 30px; margin-left: 100px; margin-right: 1px; margin-bottom: 0;">
+                <ui:Button text="FC" name="Fire_Control_Button" class="ButtonStandard" style="width: 109px; height: 95px; margin-right: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Button text="DMC" name="Damage_Control_Button" class="ButtonStandard" style="width: 109px; height: 95px; margin-right: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <ui:Button text="PU" name="Periscope_Up_Button" class="ButtonStandard" style="width: 109px; height: 95px; margin-right: 10px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

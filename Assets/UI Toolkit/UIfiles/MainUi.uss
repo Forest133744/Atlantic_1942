@@ -1,0 +1,38 @@
+
+
+
+
+.text {
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/Fonts/CONSOLA%20SDF.asset?fileID=11400000&guid=bc0ae9b652c725744ac63281dddd4214&type=2#CONSOLA SDF");
+    font-size: 38px;
+}
+
+.sonar-text {
+    color: rgb(70, 70, 79);
+    text-shadow: 0 0 8px rgb(0, 255, 153);
+    font-size: 18px;
+}
+
+.PeriscopeButton {
+    width: 80px;
+    height: 80px;
+    background-image: url("project://database/Assets/Images/Periscope_Icon.png");
+    background-size: cover;
+    background-position: center;
+    border-width: 0;
+    margin: 4px;
+}
+.ConsoleButton{
+
+    width: 80px;
+    height: 80px;
+    background-image: url("project://database/Assets/Images/Console_Screen.png");
+    background-size: cover;
+    background-position: center;
+    border-width: 0;
+    margin: 4px;
+
+
+}
+
+

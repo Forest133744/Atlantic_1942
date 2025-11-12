@@ -1,0 +1,36 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/PeriscopeUiMask.uss?fileID=7433441132597879392&amp;guid=4370e31375ee904488e6040d219ea6d7&amp;type=3#PeriscopeUiMask" />
+    <Style src="project://database/Assets/UI%20Toolkit/UIfiles/ControlRoomUss.uss?fileID=7433441132597879392&amp;guid=0f4b25be7d9614645affa18294a1c3d4&amp;type=3#ControlRoomUss" />
+    <engine:VisualElement style="flex-grow: 1; flex-direction: row;">
+        <engine:VisualElement class="boja" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0);">
+            <engine:VisualElement class="boja" style="flex-grow: 1;">
+                <engine:Button text="10" name="Periscope_Value_Button_10" class="ButtonDanger" style="position: absolute; height: 80px; width: 95px; top: 336px; left: 354px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+                <engine:Button text="ZOOM -" name="Periscope_Zoom_Minus_Button" class="ButtonStandard" style="position: absolute; top: 447px; left: 269px; height: 74px; width: 180px;" />
+            </engine:VisualElement>
+            <engine:Button text="5" name="Periscope_Value_Button_5" class="ButtonDanger" style="position: absolute; height: 80px; width: 95px; top: 336px; left: 192px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+        </engine:VisualElement>
+        <engine:VisualElement name="PeriscopeCircle" class="periscope-mask" style="position: relative; height: 812px; width: 1007px;">
+            <engine:VisualElement class="boja" style="flex-grow: 1; position: absolute; height: 3px; width: 1014px; top: 421px; left: 48px;" />
+            <engine:VisualElement class="boja" style="flex-grow: 1; height: 606px; width: 3px; align-items: flex-end; justify-content: space-between; align-self: center;" />
+        </engine:VisualElement>
+        <engine:VisualElement style="flex-grow: 1;">
+            <engine:VisualElement name="VisualElement" class="boja" style="flex-grow: 1;" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+    <engine:Label text="BEARING" class="CourseInput DepthInput DepthUnit" style="position: absolute; top: 42px; left: 1592px; height: 77px; width: 265px; font-size: 60px;" />
+    <engine:VisualElement class="boja" style="flex-grow: 1; position: absolute; height: 285px; width: 1113px; top: 795px; left: 376px; align-items: center;">
+        <engine:Button text="MEASURE" name="Periscope_Measure_Button" class="ButtonStandard" style="height: 68px; width: 207px; align-items: center; justify-content: flex-end; margin-left: 60px; margin-top: 40px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+    </engine:VisualElement>
+    <engine:Label text="SPEED" class="CourseInput DepthInput DepthUnit" style="position: absolute; top: 327px; left: 1635px; height: 108px; width: 292px; font-size: 60px;" />
+    <engine:Label text="000" name="Periscope_Course_Label" class="CourseInput DepthInput DepthUnit" style="position: absolute; top: 167px; left: 1588px; height: 59px; width: 274px; white-space: pre; -unity-text-align: lower-center; text-overflow: clip; align-self: center; align-items: auto; justify-content: space-around; align-content: center; font-size: 50px;" />
+    <engine:Button text="BACK" name="Periscope_Back_Button" class="ButtonDanger" style="position: absolute; height: 53px; width: 146px; top: 25px; left: 18px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+    <engine:Label text="1111" name="Periscope_Distance_Label" class="CourseInput DepthInput DepthUnit" style="position: absolute; top: 681px; left: 1598px; height: 59px; width: 270px; -unity-text-align: upper-center;" />
+    <engine:Button text="LEFT" name="Periscope_Left_Button" class="ButtonStandard" style="position: absolute; top: 566px; left: 31px; height: 85px; width: 202px;" />
+    <engine:Button text="1" name="Periscope_Value_Button_1" class="ButtonDanger" style="position: absolute; height: 80px; width: 95px; top: 336px; left: 31px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+    <engine:Label text="000" name="Periscope_Heading" class="CourseInput DepthInput DepthUnit" style="position: absolute; top: 260px; left: 101px; height: 59px; width: 274px; white-space: pre; -unity-text-align: lower-center; text-overflow: clip; align-self: center; align-items: auto; justify-content: space-around; align-content: center; font-size: 75px;" />
+    <engine:Label text="HEADING" class="CourseInput DepthInput DepthUnit" style="position: absolute; top: 135px; left: 105px; height: 108px; width: 292px; font-size: 60px;" />
+    <engine:Button text="ZOOM +" name="Periscope_Zoom_Plus_Button" class="ButtonStandard" style="position: absolute; top: 448px; left: 31px; height: 73px; width: 192px;" />
+    <engine:Label text="DISTANCE" class="CourseInput DepthInput DepthUnit" style="position: absolute; top: 570px; left: 1580px; height: 108px; width: 292px; font-size: 60px;" />
+    <engine:Button text="RIGHT" name="Periscope_Right_Button" class="ButtonStandard" style="position: absolute; top: 566px; left: 248px; height: 85px; width: 202px;" />
+    <engine:Label text="10" name="Periscope_Speed_Label" class="CourseInput DepthInput DepthUnit" style="position: absolute; top: 429px; left: 1598px; height: 59px; width: 270px; -unity-text-align: upper-center;" />
+</engine:UXML>

@@ -1,0 +1,18 @@
+.periscope-mask {
+    background-image: url("project://database/Assets/Images/PeriscopeMask.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.boja{
+
+
+    background-color: black
+
+}

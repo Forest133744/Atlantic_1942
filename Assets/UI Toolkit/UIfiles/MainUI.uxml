@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MainUi.uss?fileID=7433441132597879392&amp;guid=1b3d71d6f5ceea545b1668e7d3d7843a&amp;type=3#MainUi" />
+    <ui:VisualElement name="root" class="HudContainter root" style="flex-grow: 1; width: 1920px; height: 100px; position: absolute; align-items: stretch; top: 980px; left: 0; transform-origin: center; border-top-width: 2px; border-right-width: 2px; border-bottom-width: 2px; border-left-width: 2px; background-color: rgb(70, 70, 79); flex-direction: row; bottom: 1px; right: 0;">
+        <ui:Button name="Console_Button" class="root text ConsoleButton" style="width: 109px; height: 93px; background-color: rgb(70, 70, 79); cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+        <ui:VisualElement name="Parameter_section" style="flex-grow: 1; flex-direction: row;">
+            <ui:ScrollView class="text" style="height: 94px; width: 913px; margin-left: 15px; -unity-font-definition: initial; margin-right: 15px;" />
+            <ui:VisualElement name="Depth_Meter" class="text" style="flex-grow: 1; width: auto; align-items: center; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgba(255, 237, 237, 0); border-right-color: rgba(255, 237, 237, 0); border-top-color: rgba(255, 237, 237, 0); border-bottom-color: rgba(255, 237, 237, 0); border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0;">
+                <ui:Label text="Depth&#10;" name="Depth_Text" style="color: rgb(243, 243, 243);" />
+                <ui:Label text="0" name="Depth_Value" class="text sonar-text" style="font-size: 40px; color: rgb(49, 229, 82);" />
+            </ui:VisualElement>
+            <ui:VisualElement name="Speed_Meter" class="text" style="flex-grow: 1; align-items: center; border-left-color: rgba(196, 196, 196, 0); border-right-color: rgba(196, 196, 196, 0); border-top-color: rgba(196, 196, 196, 0); border-bottom-color: rgba(196, 196, 196, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;">
+                <ui:Label text="Speed" name="Speed_Text" style="color: rgb(243, 243, 243);" />
+                <ui:Label text="0" name="Speed_Value" class="sonar-text" style="color: rgb(49, 229, 83); font-size: 40px;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="Course_Meter" class="text" style="flex-grow: 1; align-items: center;">
+                <ui:Label text="Course" name="Course_Text" style="color: rgb(255, 255, 255);" />
+                <ui:Label text="0" name="Course_Value" class="sonar-text" style="color: rgb(49, 229, 83); font-size: 40px;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="Time_Meter" style="flex-grow: 1; height: 101px; width: 0; border-left-color: rgba(159, 146, 146, 0); border-right-color: rgba(159, 146, 146, 0); border-top-color: rgba(159, 146, 146, 0); border-bottom-color: rgba(159, 146, 146, 0); border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px;">
+                <ui:Button text="&#10;" name="Periscope" class="text PeriscopeButton" style="height: 88px; width: 100px; background-color: rgb(70, 70, 79); cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;); border-left-color: rgb(236, 188, 188); border-right-color: rgb(236, 188, 188); border-top-color: rgb(236, 188, 188); border-bottom-color: rgb(236, 188, 188); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

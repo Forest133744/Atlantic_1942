@@ -1,0 +1,30 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/UIfiles/ControlRoomUss.uss?fileID=7433441132597879392&amp;guid=0f4b25be7d9614645affa18294a1c3d4&amp;type=3#ControlRoomUss" />
+    <engine:VisualElement name="MainContainer" class="ControlRoomRoot" style="flex-grow: 1; flex-direction: row;">
+        <engine:VisualElement name="LeftPanel" class="PanelLeft" style="flex-grow: 1;">
+            <engine:Button text="BACK" name="Back_Button" class="ButtonDanger" style="height: 53px; width: 146px; align-self: flex-start; margin-top: 15px; font-size: 30px; margin-left: 15px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <engine:Label text="TORPEDO TUBE 1" name="Torpedo_Tube_1_Label" class="PanelTitle" style="margin-top: 77px; justify-content: flex-end; align-items: flex-start; align-self: center; font-size: 40px;" />
+            <engine:Label text="STATUS&#10;" class="PanelTitle" style="margin-top: 20px; font-size: 35px;" />
+            <engine:Label text="EMPTY" name="Torpedo_Tube_1_Status_Label" class="ReadoutMedium" style="font-size: 50px;" />
+            <engine:Button text="LOAD" name="Torpedo_Tube_1_Load_Button" class="ButtonStandard" style="height: 114px; width: 260px; align-self: center; margin-top: 25px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <engine:Button text="LAUNCH" name="Torpedo_Tube_1_Launch_Button" class="ButtonDanger" style="height: 126px; width: 344px; align-self: center; margin-top: 50px; font-size: 50px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+        </engine:VisualElement>
+        <engine:VisualElement name="MiddlePanel" class="PanelCenter" style="flex-grow: 1; align-items: center;">
+            <engine:Label text="FIRE CONTROL" class="PanelTitle" style="align-items: center; width: auto; font-size: 55px;" />
+            <engine:Label text="TORPEDO TUBE 2" class="PanelTitle" style="margin-top: 70px; justify-content: flex-end; align-items: flex-start; align-self: center; font-size: 40px;" />
+            <engine:Label text="STATUS&#10;" class="PanelTitle" style="margin-top: 20px; font-size: 35px;" />
+            <engine:Label text="EMPTY" name="Torpedo_Tube_2_Status_Label" class="ReadoutMedium" style="font-size: 50px;" />
+            <engine:Button text="LOAD" name="Torpedo_Tube_2_Load_Button" class="ButtonStandard" style="height: 114px; width: 256px; align-self: center; margin-top: 25px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <engine:Button text="LAUNCH" name="Torpedo_Tube_2_Launch_Button" class="ButtonDanger" style="height: 126px; width: 344px; align-self: center; margin-top: 50px; font-size: 50px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <engine:Label text="HIGH PRESSURE AIR" class="ReadoutMedium" style="margin-top: 75px;" />
+            <engine:Label text="85%" name="HighPressureAir_Label" class="ReadoutMedium" style="margin-top: 15px;" />
+        </engine:VisualElement>
+        <engine:VisualElement name="RightPanel" class="PanelRight" style="flex-grow: 1;">
+            <engine:Label text="TORPEDO TUBE 3" class="PanelTitle" style="margin-top: 150px; justify-content: flex-end; align-items: flex-start; align-self: center; font-size: 40px;" />
+            <engine:Label text="STATUS&#10;" class="PanelTitle" style="margin-top: 20px; font-size: 35px;" />
+            <engine:Label text="EMPTY" name="Torpedo_Tube_3_Status_Label" class="ReadoutMedium" style="font-size: 50px;" />
+            <engine:Button text="LOAD" name="Torpedo_Tube_3_Load_Button" class="ButtonStandard" style="height: 114px; width: 256px; align-self: center; margin-top: 25px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+            <engine:Button text="LAUNCH" name="Torpedo_Tube_3_Launch_Button" class="ButtonDanger" style="height: 126px; width: 344px; align-self: center; margin-top: 50px; font-size: 50px; cursor: url(&quot;project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&amp;guid=70a879e95e284c646a976e3d67551d96&amp;type=3#Link-Select&quot;);" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

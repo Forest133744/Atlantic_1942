@@ -1,0 +1,198 @@
+.ControlRoomRoot {
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+    background-color: rgb(15, 17, 19);
+    border: 3px solid rgba(0, 255, 100, 0.1);
+}
+
+.PanelLeft {
+    flex-direction: column;
+    justify-content: flex-start;
+    border: 2px solid rgba(0, 255, 100, 0.35);
+    background-color: rgb(25, 27, 31);
+    padding: 3px;
+    margin: 3px;
+    gap: 3px;
+    box-shadow: inset 0 0 15px rgba(0, 255, 100, 0.08);
+}
+
+.PanelCenter {
+    flex-direction: column;
+    justify-content: flex-start;
+    border: 2px solid rgba(0, 255, 100, 0.35);
+    background-color: rgb(25, 27, 31);
+    padding: 3px;
+    margin: 3px;
+    gap: 3px;
+    box-shadow: inset 0 0 15px rgba(0, 255, 100, 0.08);
+}
+
+.PanelRight {
+    flex-direction: column;
+    justify-content: flex-start;
+    border: 2px solid rgba(0, 255, 100, 0.35);
+    background-color: rgb(25, 27, 31);
+    padding: 3px;
+    margin: 3px;
+    gap: 3px;
+    box-shadow: inset 0 0 15px rgba(0, 255, 100, 0.08);
+}
+
+.PanelLeft {
+    flex-basis: 30%;
+}
+
+.PanelCenter {
+    flex-basis: 40%;
+    align-items: center;
+}
+
+.PanelRight {
+    flex-basis: 30%;
+}
+
+.PanelTitle {
+    color: rgb(0, 255, 100);
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0 0 3px 0;
+    text-shadow: 0 0 5px rgba(0, 255, 100, 0.5);
+    align-self: center;
+}
+
+.ReadoutLarge {
+    color: rgb(0, 255, 100);
+    font-size: 58px;
+    font-family: monospace;
+    text-shadow: 0 0 10px rgba(0, 255, 100, 0.8);
+    align-self: center;
+    margin: 0;
+}
+
+.ReadoutMedium {
+    color: rgb(0, 255, 100);
+    font-size: 40px;
+    font-family: monospace;
+    text-shadow: 0 0 8px rgba(0, 255, 100, 0.7);
+    align-self: center;
+    margin: 0;
+}
+
+.DepthInput {
+    flex-direction: row;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.CourseInput {
+    flex-direction: row;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.DepthDigit {
+    color: rgb(0, 255, 100);
+    font-size: 46px;
+    font-family: monospace;
+    margin: 0 3px;
+    cursor: pointer;
+    text-shadow: 0 0 10px rgba(0, 255, 100, 0.7);
+    transition: color 0.1s ease;
+}
+
+.DepthDigit:hover {
+    color: rgb(180, 255, 180);
+}
+
+.DepthUnit {
+    color: rgb(0, 255, 100);
+    font-size: 42px;
+    font-family: monospace;
+    text-shadow: 0 0 8px rgba(0, 255, 100, 0.6);
+}
+
+.ButtonStandard {
+    background-color: rgba(0, 255, 100, 0.06);
+    border: 1px solid rgba(0, 255, 100, 0.4);
+    color: rgb(0, 255, 100);
+    height: 38px;
+    font-size: 30px;
+    font-family: monospace;
+    margin: 1px 0;
+}
+
+.ButtonDanger {
+    background-color: rgba(255, 60, 60, 0.08);
+    border: 1px solid rgba(255, 60, 60, 0.6);
+    color: rgb(255, 90, 90);
+    height: 38px;
+    font-size: 30px;
+    font-family: monospace;
+    margin: 1px 0;
+}
+
+.ButtonStandard:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    transition: background-color 0.2s ease;
+    cursor: url("project://database/Assets/UI%20Toolkit/Cursors/Link-Select.png?fileID=2800000&guid=70a879e95e284c646a976e3d67551d96&type=3#Link-Select");
+}
+
+.ButtonDanger:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    transition: background-color 0.2s ease;
+}
+
+.sonar {
+    width: 640px;
+    height: 640px;
+    border-radius: 50%;
+    border-top-width: 4px;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    border-left-width: 4px;
+    background-color: rgba(18, 78, 18, 0.3);
+    border-top-color: rgba(0, 255, 0, 0.3);
+    border-right-color: rgba(0, 255, 0, 0.3);
+    border-bottom-color: rgba(0, 255, 0, 0.3);
+    border-left-color: rgba(0, 255, 0, 0.3);
+    border-top-style: solid;
+    border-right-style: solid;
+    border-bottom-style: solid;
+    border-left-style: solid;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.sonar-line {
+    width: 2px;
+    height: 316px;
+    background-color: rgba(0, 255, 0, 0.8);
+    transform-origin: bottom center;
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+}
+
+.SonarCircle {
+    width: 570px;
+    height: 570px;
+    border-radius: 50%;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-top-color: rgba(0, 255, 0, 0.3);
+    border-right-color: rgba(0, 255, 0, 0.3);
+    border-bottom-color: rgba(0, 255, 0, 0.3);
+    border-left-color: rgba(0, 255, 0, 0.3);
+    border-top-style: solid;
+    border-right-style: solid;
+    border-bottom-style: solid;
+    border-left-style: solid;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+}
